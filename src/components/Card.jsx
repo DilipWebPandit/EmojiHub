@@ -25,6 +25,7 @@ function Card({ selectedType, emojiDetails, svgUrl }) {
           emojiDetails.tags.map((tag, i) => (
             <span className="tag" key={tag}>
               {tag}
+              {i !== emojiDetails.tags.length - 1 && ", "}
             </span>
           ))
         ) : (
